@@ -129,17 +129,6 @@ As **Director of Data Science**, I work across scientific and operational questi
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Frank's GitHub Stats](https://github-readme-stats.vercel.app/api?username=biomystery&show_icons=true&theme=vue&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=biomystery&layout=compact&theme=vue&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 
 ### 🤝 Let's Connect
